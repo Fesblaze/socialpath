@@ -1,0 +1,54 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(21, 21, 21);
+  color: rgb(255, 255, 255);
+}
+#header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+#header .location {
+  font: bold 16px Arial, sans-serif;
+  margin: 1px;
+  color: rgb(170, 214, 12);
+}
+#header .bio {
+  font: normal 12px Arial, sans-serif;
+  margin: 20px;
+  color: lightgray;
+}
+#header h1 {
+  margin: 10px;
+  font: bold 20px Arial, sans-serif;
+}
+#main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: rgb(33, 33, 33);
+  width: 390px;
+  margin: 100px auto;
+  border-radius: 20px;
+}
+body img {
+  clip-path: circle(50%);
+  width: 120px;
+  height: 120px;
+}
+#social .git {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgb(41, 41, 41);
+  text-decoration: none;
+  color: white;
+  padding: 10px 100px;
+  margin: 10px;
+  border-radius: 10px;
+}
